@@ -35,7 +35,7 @@ A big shoutout to Coding Liquids for the insightful Flutter course that paved th
 
 
 ## Contact
-Sagnik Bhattacharya - sagnikbhattacharya@codingliquids.com
+Sagnik Bhattacharya
 
 ## Project Link: https://github.com/sagnik150699/complete-budget-app
 
